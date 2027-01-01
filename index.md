@@ -3,6 +3,8 @@ layout: default
 title: Home
 ---
 
+[Home](/) | [Notes](/notes/)
+
 # About Me
 
 Self introduction

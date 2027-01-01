@@ -1,0 +1,51 @@
+---
+layout: default
+---
+
+<p>
+  <a href="/">Home</a> |
+  <a href="/notes/">Notes</a>
+</p>
+
+<h1>{{ page.title }}</h1>
+
+{{ content }}
+
+{% if page.name == "index.md" %}
+
+  {% assign entries = site.pages | sort: "title" %}
+  {% assign folder = page.path | remove: "index.md" %}
+
+  <ul>
+    {% for entry in entries %}
+
+      {% assign prefix = entry.path | slice: 0, folder.size %}
+
+      {% if prefix == folder and entry.path != page.path %}
+
+        {% assign relative = entry.path | remove_first: folder %}
+        {% assign parts = relative | split: "/" %}
+
+        {% if parts.size == 1 %}
+          <li>
+            <a href="{{ entry.url | relative_url }}">
+              {{ entry.title }}
+            </a>
+          </li>
+
+        {% elsif parts.size == 2 and entry.name == "index.md" %}
+          <li>
+            <strong>
+              <a href="{{ entry.url | relative_url }}">
+                {{ entry.title }}
+              </a>
+            </strong>
+          </li>
+        {% endif %}
+
+      {% endif %}
+
+    {% endfor %}
+  </ul>
+
+{% endif %}

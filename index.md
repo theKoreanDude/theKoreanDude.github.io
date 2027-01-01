@@ -7,6 +7,7 @@ title: Home
 
 Self introduction
 
+<!--
 ## Research Interests
 
 - Levitodynamics
@@ -31,3 +32,4 @@ D. Kim et al., Communications Physics (2025).
 Quantum Machines Unit  
 Okinawa Institute of Science and Technology  
 Okinawa, Japan
+-->

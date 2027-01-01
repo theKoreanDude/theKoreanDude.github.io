@@ -1,2 +1,9 @@
 title: Daehee Kim
 theme: jekyll-theme-minimal
+
+defaults:
+  - scope:
+      path: "notes"
+      type: "pages"
+    values:
+      layout: notes

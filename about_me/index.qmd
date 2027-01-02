@@ -4,4 +4,4 @@ toc: false
 ---
 
 Hi, my name is Daehee Kim.
-
+Here's my [CV](/assets/files/CV_Daehee_Kim_2027_01.pdf){target="_blank"}.

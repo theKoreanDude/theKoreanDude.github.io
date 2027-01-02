@@ -8,22 +8,23 @@ website:
 
   navbar:
     left:
-      - text: Home
+      - text: HOME
         href: index.qmd
-      - text: Notes
-        href: notes/index.qmd
-      - text: About Me
+      - text: BLOG
+        href: blog/index.qmd
+      - text: ABOUT ME
         href: about_me/index.qmd
 
   sidebar:
-    - title: "Notes"
+    - title: "BLOG"
       style: docked
-      contents: notes
+      contents: blog
 
   search: true
 
 format:
   html:
     theme: cosmo
+    css: styles.css
     toc: true
     html-math-method: mathjax

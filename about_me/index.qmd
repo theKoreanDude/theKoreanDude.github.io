@@ -1,7 +1,9 @@
 ---
-title: "About Me"
+title: "ABOUT ME"
 toc: false
 ---
 
-Hi, my name is Daehee Kim.
+Hi, I am a PhD student at the [Okinawa Institute of Science and Technology (OIST)](https://www.oist.jp/){target="_blank"} in Japan. 
+I am a member of the [Quantum Machines Unit](https://www.oist.jp/research/research-units/qmech){target="_blank"}.
+
 Here's my [CV](/assets/files/CV_Daehee_Kim_2027_01.pdf){target="_blank"}.

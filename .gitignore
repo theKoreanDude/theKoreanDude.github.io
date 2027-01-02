@@ -1,0 +1,16 @@
+# Quarto
+/.quarto/
+/_site/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+
+# Jekyll
+.sass-cache/
+.jekyll-cache/
+**/*.quarto_ipynb

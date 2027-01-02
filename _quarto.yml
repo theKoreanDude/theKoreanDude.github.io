@@ -1,0 +1,27 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Daehee Kim"
+  site-url: "https://thekoreandude.github.io"
+
+  navbar:
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Notes
+        href: notes/index.qmd
+
+  sidebar:
+    - title: "Notes"
+      style: docked
+      contents: notes
+
+  search: true
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    html-math-method: mathjax

@@ -1,5 +1,6 @@
 ---
-title: Notes
+title: "Notes"
+toc: false
 ---
 
 A collection of things I would like to remember.

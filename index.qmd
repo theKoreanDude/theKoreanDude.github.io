@@ -1,9 +1,7 @@
 ---
-layout: default
-title: Home
+title: "Daehee Kim"
+toc: false
 ---
-
-[Home](/) | [Notes](/notes/)
 
 # About Me
 

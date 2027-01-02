@@ -8,8 +8,8 @@ website:
 
   navbar:
     left:
-      - text: HOME
-        href: index.qmd
+      # - text: HOME
+      #   href: index.qmd
       - text: BLOG
         href: blog/index.qmd
       - text: ABOUT ME
